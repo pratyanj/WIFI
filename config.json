@@ -1,0 +1,6 @@
+{
+    "daily_limit_mb": 1024,
+    "monthly_limit_mb": 51200,
+    "alert_enabled": true,
+    "app_tracking_enabled": true
+}
